@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I’m Gaurang 👋
 
-<!--
-**LeoMessi1812/LeoMessi1812** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Third-year Computer Science and Engineering student, working towards a career in **data science**.
 
-Here are some ideas to get you started:
+## What I’m working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Bharat Live**: my current project (since Nov 2026)
+- **Open source**: getting started, with my first pull request to [tldr-pages](https://github.com/tldr-pages/tldr/pull/26354)
+
+## Toolbox
+
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=flat&logo=archlinux&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+## Off the keyboard ⚽
+
+I’ve played for my college football team since 2024. Messi fan, Inter Milan supporter. 🖤💙
+
+## Find me
+
+[LinkedIn](https://www.linkedin.com/in/gaurangluthra18122022) · [X](https://x.com/Leo_Is_Infinity) · [Email](mailto:gauluthra@gmail.com)
