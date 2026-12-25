@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Gaurang Luthra, data, code, football">
+<defs>
+<radialGradient id="a"><stop offset="0" stop-color="#75aadb" stop-opacity=".75"/><stop offset="1" stop-color="#75aadb" stop-opacity="0"/></radialGradient>
+<radialGradient id="b"><stop offset="0" stop-color="#1d3fd1" stop-opacity=".8"/><stop offset="1" stop-color="#1d3fd1" stop-opacity="0"/></radialGradient>
+<radialGradient id="c"><stop offset="0" stop-color="#8b6fd6" stop-opacity=".55"/><stop offset="1" stop-color="#8b6fd6" stop-opacity="0"/></radialGradient>
+<clipPath id="r"><rect width="1200" height="420" rx="24"/></clipPath>
+</defs>
+<style>
+.a{animation:a 14s ease-in-out infinite alternate}
+.b{animation:b 18s ease-in-out infinite alternate}
+.c{animation:c 16s ease-in-out infinite alternate}
+@keyframes a{to{transform:translate(420px,60px)}}
+@keyframes b{to{transform:translate(-380px,-50px)}}
+@keyframes c{to{transform:translate(260px,-80px)}}
+</style>
+<g clip-path="url(#r)">
+<rect width="1200" height="420" fill="#07080f"/>
+<ellipse class="a" cx="260" cy="90" rx="420" ry="260" fill="url(#a)"/>
+<ellipse class="b" cx="950" cy="340" rx="480" ry="300" fill="url(#b)"/>
+<ellipse class="c" cx="480" cy="400" rx="360" ry="220" fill="url(#c)"/>
+<text x="600" y="222" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-size="88" fill="#ffffff">Gaurang Luthra</text>
+<text x="600" y="282" text-anchor="middle" font-family="'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif" font-size="18" letter-spacing="9" fill="#dbe6ff" fill-opacity=".85">DATA  ·  CODE  ·  FOOTBALL</text>
+</g>
+</svg>
