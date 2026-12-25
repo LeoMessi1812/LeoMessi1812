@@ -2,18 +2,29 @@
   <img src="assets/aurora.svg" width="100%" alt="Gaurang Luthra: data, code, football">
 </p>
 
+<h3 align="center">About me</h3>
+
 <p align="center">
-  Third-year Computer Science student, working towards <b>data science</b>.<br>
-  Currently building <b>Bharat Live</b> and taking my first steps in open source<br>
-  with a <code>pacsearch</code> page for <a href="https://github.com/tldr-pages/tldr/pull/26354">tldr-pages</a>.
+  I’m a third-year Computer Science and Engineering student<br>
+  with my sights set on becoming a <b>data scientist</b>.
 </p>
 
 <p align="center">
-  <sub>C++ &nbsp;·&nbsp; SQL &nbsp;·&nbsp; Git &nbsp;·&nbsp; Arch Linux</sub>
+  Right now I’m building <b>Bharat Live</b>, and picking up<br>
+  Python and NumPy alongside C, C++ and SQL.
 </p>
 
 <p align="center">
-  <sub><i>College football team since 2024. Messi. Inter Milan.</i></sub>
+  My daily driver is Arch Linux on a Dell Latitude 5490.<br>
+  Away from the screen, you’ll find me on the football pitch.
+</p>
+
+<p align="center">
+  <sub>Python &nbsp;·&nbsp; NumPy &nbsp;·&nbsp; C &nbsp;·&nbsp; C++ &nbsp;·&nbsp; SQL &nbsp;·&nbsp; Git &nbsp;·&nbsp; Arch Linux</sub>
+</p>
+
+<p align="center">
+  <i>College football team &nbsp;/&nbsp; Messi &nbsp;/&nbsp; Inter Milan</i>
 </p>
 
 <p align="center">
