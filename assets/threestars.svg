@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Gaurang Luthra, three stars over sky blue and white stripes">
+<defs>
+<clipPath id="r"><rect width="1200" height="420" rx="20"/></clipPath>
+<path id="s" d="M0 -28L6.6 -9.1L26.6 -8.7L10.7 3.5L16.5 22.7L0 11.3L-16.5 22.7L-10.7 3.5L-26.6 -8.7L-6.6 -9.1Z"/>
+<linearGradient id="v" x1="0" y1="0" x2="0" y2="1"><stop offset=".15" stop-color="#101826" stop-opacity="0"/><stop offset=".4" stop-color="#101826"/><stop offset=".88" stop-color="#101826"/><stop offset="1" stop-color="#101826" stop-opacity=".2"/></linearGradient>
+</defs>
+<style>text{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif}</style>
+<g clip-path="url(#r)">
+<rect width="1200" height="420" fill="#101826"/>
+<g fill="#6cbbe8"><rect x="350" width="100" height="420"/><rect x="750" width="100" height="420"/></g>
+<rect x="550" width="100" height="420" fill="#f2f4f7"/>
+<rect width="1200" height="420" fill="url(#v)"/>
+<g fill="#e3b53c"><use href="#s" x="500" y="128"/><use href="#s" x="600" y="103"/><use href="#s" x="700" y="128"/></g>
+<g fill="#e3b53c" font-size="22" font-weight="700" text-anchor="middle"><text x="500" y="86">78</text><text x="600" y="61">86</text><text x="700" y="86">22</text></g>
+<text x="600" y="260" text-anchor="middle" font-size="84" font-weight="900" letter-spacing="5" fill="#ffffff">GAURANG LUTHRA</text>
+<text x="600" y="320" text-anchor="middle" font-size="21" letter-spacing="4" fill="#a9d8f5">CSE STUDENT  /  FUTURE DATA SCIENTIST  /  FOOTBALLER</text>
+</g>
+</svg>
