@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/aurora.svg" width="100%" alt="Gaurang Luthra: data, code, football">
+  <img src="assets/matchday.svg" width="100%" alt="Gaurang Luthra: CSE student, future data scientist, footballer">
 </p>
 
 <h3 align="center">About me</h3>
@@ -10,17 +10,17 @@
 </p>
 
 <p align="center">
-  Right now I’m building <b>Bharat Live</b>, and picking up<br>
-  Python and NumPy alongside C, C++ and SQL.
+  Right now I’m building <b>Bharat Live</b> and growing<br>
+  my Python and NumPy, alongside C, C++ and SQL.
 </p>
 
 <p align="center">
-  My daily driver is Arch Linux on a Dell Latitude 5490.<br>
-  Away from the screen, you’ll find me on the football pitch.
+  Football is the other half. I’ve played for my college team<br>
+  since 2024, I follow Inter Milan, and Messi is the reason for the 10.
 </p>
 
 <p align="center">
-  <sub>Python &nbsp;·&nbsp; NumPy &nbsp;·&nbsp; C &nbsp;·&nbsp; C++ &nbsp;·&nbsp; SQL &nbsp;·&nbsp; Git &nbsp;·&nbsp; Arch Linux</sub>
+  <sub>Python &nbsp;·&nbsp; NumPy &nbsp;·&nbsp; C &nbsp;·&nbsp; C++ &nbsp;·&nbsp; SQL &nbsp;·&nbsp; Git</sub>
 </p>
 
 <p align="center">
